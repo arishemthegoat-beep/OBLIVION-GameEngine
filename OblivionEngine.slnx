@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OblivionEngine/OblivionEngine.vcxproj" Id="404e760e-eb6a-4ac2-98a1-6c508ac19579" />
+</Solution>
